@@ -1,0 +1,34 @@
+body {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    width: 900px;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+}
+
+.left-part,
+.right-part {
+    flex: 1;
+    background-color: #D91023;
+}
+
+.center-part {
+    flex: 1;
+    background-color: #FFFFFF;
+}
+
+.left-part {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.right-part {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
